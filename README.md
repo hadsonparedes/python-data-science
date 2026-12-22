@@ -617,7 +617,7 @@ Un modelo que no se puede explicar o que no se puede integrar en producción no 
 > Publicaciones semanales...!
 
 
-[![Networking: Linkedin](https://img.shields.io/badge/LinkedIn-Hadson%20Paredes-blue?logo=linkedin&style=flat)](https://www.linkedin.com/in/hadson-paredes/) 
-[![Networking: Facebook](https://img.shields.io/badge/Facebook-Hadson%20Paredes%20Cordova-Gree?logo=facebook&style=flat)](https://www.facebook.com/hadson.paredescordova/) 
+[![Networking: Linkedin](https://img.shields.io/badge/LinkedIn-Hadson%20Paredes-blue?logo=linkedin&style=flat)](https://www.linkedin.com/in/hadsonparedes/) 
+[![Networking: Facebook](https://img.shields.io/badge/Facebook-Hadson%20Paredes%20Cordova-Gree?logo=facebook&style=flat)](https://www.facebook.com/hadsonparedes/) 
 [![Networking: X](https://img.shields.io/badge/Hadson%20Paredes-black?logo=x&style=flat)](https://x.com/hadson_paredes)
 [![hadsonpar: blog](https://img.shields.io/badge/Blog-blog.hadsonpar-orange?logo=linkedin&style=flat)](https://blog.hadsonpar.com/)
